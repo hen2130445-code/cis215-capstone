@@ -31,7 +31,8 @@ The body-mass comparison uses 333 records with recorded sex and body mass. The 1
 
 - `data/raw/` contains the original dataset.
 - `notebooks/analysis.ipynb` contains the data exploration and analysis.
-- `output/figures/` will contain charts created for the project.
+- `output/figures/` contains the three generated charts.
 
-## Tool assistance
-I used ChatGPT for guidance with Git and GitHub setup, troubleshooting Jupyter and pandas, and preparing the initial data exploration and chart. I ran the commands and reviewed the results.
+## Tool Assistance
+
+ChatGPT, GPT-6 Luna (High), helped me troubleshoot Jupyter and develop code for data cleaning, grouped summaries, and visualizations. I ran the notebook and reviewed the outputs. A classmate also suggested ways to improve the project’s organization and clarity.
