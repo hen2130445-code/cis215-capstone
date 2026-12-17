@@ -1,6 +1,18 @@
-.DS_Store
-__pycache__/
+# JupyterLab autosave folders
 .ipynb_checkpoints/
+
+# Python cache files and virtual environments
+__pycache__/
+*.py[cod]
 .venv/
 venv/
-*.py[cod]
+
+# Operating system clutter
+.DS_Store
+Thumbs.db
+
+# Secrets never belong in a repository
+.env
+credentials.json
+
+# Large data files (over 10 MB) go here. penguins.csv is small, so it is committed.
